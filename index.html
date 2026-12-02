@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Құндылықтар кодексі | Құндылықтар лабораториясы</title>
+<style>
+:root{--navy:#122943;--blue:#245b91;--gold:#e8bb63;--bg:#f4f6fa;--text:#243449;--muted:#66758a;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.6 Arial,sans-serif;color:var(--text)}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 3px 16px #14283c30}
+.top{max-width:1180px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--gold)}
+nav{display:flex;gap:14px;flex-wrap:wrap}nav a{color:#eaf0f7;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+button,.btn{border:0;border-radius:9px;padding:11px 16px;background:var(--gold);color:#182b40;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+button.secondary{background:#e8eef5;color:var(--navy)}button:hover,.btn:hover{filter:brightness(.96)}
+.hero{background:linear-gradient(120deg,#122943f2,#245b91e8);color:white;padding:70px 20px}
+.wrap{max-width:1180px;margin:auto}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.1;max-width:800px;margin:10px 0}.hero p{max-width:700px;color:#e1eaf4;font-size:18px}
+main{max-width:1180px;margin:auto;padding:30px 20px 70px}.section{padding:34px 0;scroll-margin-top:90px}
+.heading h2{color:var(--navy);font-size:30px;margin:0}.heading p{color:var(--muted);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:17px}
+.card{background:white;padding:22px;border-radius:15px;border:1px solid #e6eaf0;box-shadow:0 6px 18px #1d35550a}
+.card h3{color:var(--navy);margin:6px 0}.card p{color:var(--muted);margin:5px 0}.emoji{font-size:27px}
+.layout{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+.sidebar{background:white;border-radius:14px;padding:16px;position:sticky;top:82px}.sidebar a{display:block;text-decoration:none;color:var(--blue);padding:7px 4px;border-bottom:1px solid #eef1f5}
+.article{background:white;border-radius:14px;padding:25px;min-height:270px}.article h2{color:var(--navy);margin-top:0}.article h3{color:var(--blue)}
+.search{width:100%;padding:13px;border:1px solid #d5dce6;border-radius:10px;font-size:16px;margin:12px 0 18px}
+.authbox{background:white;border-radius:16px;padding:24px;max-width:520px;box-shadow:0 8px 25px #1d355510}
+form{display:grid;gap:12px}label{font-weight:700;font-size:14px}input,select,textarea{width:100%;padding:12px;border:1px solid #d4dce6;border-radius:9px;font:inherit;background:white}
+.note{background:#fff7e6;border-left:4px solid var(--gold);padding:13px 16px;border-radius:8px;color:#614a20;font-size:14px}
+.hidden{display:none!important}.userbar{display:flex;gap:10px;align-items:center;color:#eaf0f7;font-size:14px}
+footer{background:#0c1e31;color:#dbe5ef;text-align:center;padding:28px 15px}footer b{color:var(--gold)}
+.quiz-option{display:block;width:100%;text-align:left;margin:9px 0;background:#f0f4f8;color:var(--navy)}
+.quiz-option:disabled{opacity:.8;cursor:default}.result{font-weight:bold;color:#946b18;min-height:28px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.sidebar{position:static}.top{align-items:flex-start}.hero{padding:50px 20px}}
+</style>
+</head>
+<body>
+<header><div class="top">
+ <div class="brand">ҚҰНДЫЛЫҚТАР <span>ЛАБОРАТОРИЯСЫ</span></div>
+ <nav><a href="#home">Басты бет</a><a href="#codex">Құндылықтар кодексі</a><a href="#professional">Кәсіби тұлға</a><a href="#quiz">Тест</a><a href="#account">Жеке кабинет</a></nav>
+ <div class="userbar"><span id="userLabel">Қонақ</span><button id="headerAuth" onclick="showAccount()">Кіру / Тіркелу</button></div>
+</div></header>
+
+<div class="hero" id="home"><div class="wrap">
+ <div style="color:var(--gold);font-weight:bold;letter-spacing:2px">БІЛІМ • ТӘРБИЕ • КӘСІБИЛІК</div>
+ <h1>Құндылықтар — кәсіби тұлғаның негізі</h1>
+ <p>Адамгершілік қасиеттерді танып, кәсіби мәдениетті дамытуға арналған білім беру кеңістігі. Құндылықтарды оқы, өз біліміңді тексер және күнделікті өмірде қолдан.</p>
+ <a class="btn" href="#codex">Кодексті оқу →</a>
+</div></div>
+
+<main>
+<section class="section" id="about">
+ <div class="heading"><h2>Лаборатория туралы</h2><p>Бұл сайттың мақсаты — болашақ мамандардың тұлғалық және кәсіби құндылықтарын дамыту.</p></div>
+ <div class="grid">
+  <div class="card"><div class="emoji">📖</div><h3>Үйрену</h3><p>Құндылықтардың мағынасын түсініп, кәсіби ортадағы орнын білу.</p></div>
+  <div class="card"><div class="emoji">🧭</div><h3>Бағдар алу</h3><p>Күрделі жағдайда дұрыс шешім қабылдауға көмектесетін қағидаларды меңгеру.</p></div>
+  <div class="card"><div class="emoji">🌱</div><h3>Даму</h3><p>Өзін-өзі жетілдіріп, қоғамға пайдалы әрі жауапты маман болуға ұмтылу.</p></div>
+ </div>
+</section>
+
+<section class="section" id="codex">
+ <div class="heading"><h2>Құндылықтар кодексі</h2><p>Төмендегі бөлімдерден құндылық туралы мәліметті таңда немесе іздеу жолағын пайдалан.</p></div>
+ <input class="search" id="search" placeholder="Құндылықты іздеу... (мысалы: адалдық)" oninput="filterValues()">
+ <div class="layout">
+  <aside class="sidebar" id="sideLinks">
+   <b>Кодекс бөлімдері</b>
+   <a href="#" onclick="showArticle('honesty');return false">Адалдық</a>
+   <a href="#" onclick="showArticle('responsibility');return false">Жауапкершілік</a>
+   <a href="#" onclick="showArticle('respect');return false">Сыйластық</a>
+   <a href="#" onclick="showArticle('justice');return false">Әділдік</a>
+   <a href="#" onclick="showArticle('diligence');return false">Еңбекқорлық</a>
+   <a href="#" onclick="showArticle('empathy');return false">Жанашырлық</a>
+   <a href="#" onclick="showArticle('patriotism');return false">Отансүйгіштік</a>
+   <a href="#" onclick="showArticle('ethics');return false">Кәсіби этика</a>
+  </aside>
+  <article class="article" id="article">
+   <h2>Құндылықтар кодексіне қош келдіңіз!</h2>
+   <p>Сол жақтағы бөлімді таңдаңыз. Әр құндылықтың анықтамасы, кәсіби өмірдегі маңызы және күнделікті қолдану үлгісі берілген.</p>
+   <h3>Негізгі қағида</h3><p>Білікті маман болу үшін білім мен дағдыны адамгершілік құндылықтармен ұштастыру қажет.</p>
+  </article>
+ </div>
+</section>
+
+<section class="section" id="professional">
+ <div class="heading"><h2>Кәсіби тұлға қандай болуы керек?</h2><p>Кәсіби тұлға — өз мамандығын меңгерген және қоғам алдындағы жауапкершілігін түсінетін адам.</p></div>
+ <div class="grid">
+  <div class="card"><div class="emoji">🎓</div><h3>Кәсіби білім</h3><p>Мамандыққа қажетті теориялық білім мен практикалық дағдыны меңгеру.</p></div>
+  <div class="card"><div class="emoji">🤝</div><h3>Қарым-қатынас мәдениеті</h3><p>Әріптестермен, клиенттермен және қоғаммен сыпайы сөйлесу.</p></div>
+  <div class="card"><div class="emoji">🛡️</div><h3>Кәсіби жауапкершілік</h3><p>Міндеттерді сапалы орындау, қауіпсіздік пен этиканы сақтау.</p></div>
+  <div class="card"><div class="emoji">🚀</div><h3>Үздіксіз даму</h3><p>Жаңа білімді меңгеріп, тәжірибе арқылы біліктілікті арттыру.</p></div>
+ </div>
+</section>
+
+<section class="section" id="quiz">
+ <div class="heading"><h2>Білімді тексеру</h2><p>Құндылықтар туралы шағын тест.</p></div>
+ <div class="card" style="max-width:760px">
+  <h3 id="qText">1. Адалдық дегеніміз не?</h3><div id="qAnswers"></div>
+  <div class="result" id="qResult" aria-live="polite"></div>
+  <button id="qNext" onclick="nextQ()" class="hidden">Келесі сұрақ →</button>
+ </div>
+</section>
+
+<section class="section" id="account">
+ <div class="heading"><h2>Жеке кабинет</h2><p>Материалдарды барлығы оқи алады. Тест нәтижесін сақтау және жеке кабинет үшін тіркеліңіз.</p></div>
+ <div class="authbox">
+  <div id="authForms">
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px">
+    <button type="button" onclick="switchForm('register')">Тіркелу</button>
+    <button type="button" class="secondary" onclick="switchForm('login')">Кіру</button>
+   </div>
+   <form id="registerForm">
+    <label>Аты-жөнің<input id="regName" required minlength="2" placeholder="Мысалы: Айдана"></label>
+    <label>Электрондық пошта<input id="regEmail" type="email" required placeholder="example@mail.com"></label>
+    <label>Құпиясөз<input id="regPass" type="password" required minlength="6" placeholder="Кемінде 6 таңба"></label>
+    <button type="submit">Тіркелу</button>
+   </form>
+   <form id="loginForm" class="hidden">
+    <label>Электрондық пошта<input id="loginEmail" type="email" required></label>
+    <label>Құпиясөз<input id="loginPass" type="password" required></label>
+    <button type="submit">Кіру</button>
+   </form>
+   <p id="authMessage" aria-live="polite"></p>
+  </div>
+  <div id="profile" class="hidden">
+   <h3>Жеке кабинет</h3><p id="profileText"></p><p id="profileResult"></p>
+   <p>Сіз платформаға сәтті кірдіңіз. Құндылықтар кодексін оқып, тест тапсыра аласыз.</p>
+   <button id="logoutBtn" type="button">Аккаунттан шығу</button>
+  </div>
+  <div class="note" style="margin-top:18px">Құпиясөз серверде хэш түрінде сақталады. Материалдарды тіркелмей-ақ оқуға болады.</div>
+ </div>
+</section>
+</main>
+<footer><b>ҚҰНДЫЛЫҚТАР ЛАБОРАТОРИЯСЫ</b><br>Құндылықтарды таны • Өзіңді дамыт • Кәсіби тұлға бол<br><small>© 2026 Оқу жобасы</small></footer>
+
+<script>
+const articles={
+honesty:{title:"Адалдық",sub:"Шындыққа берік болу және сенім қалыптастыру.",body:"Адалдық — адамның сөзі мен ісінің бір жерден шығуы, шындықты айтуы және алдаудан аулақ болуы. Адал маман өз жұмысын ашық орындайды, қателігін мойындайды және өзгенің еңбегін иемденбейді.",example:"Мысал: тапсырмада қате жіберсе, оны жасырмай, түзету жолын ұсыну.",importance:"Кәсіби ортада адалдық әріптестер мен қоғамның сенімін арттырады."},
+responsibility:{title:"Жауапкершілік",sub:"Өз міндеті мен шешімінің нәтижесіне жауап беру.",body:"Жауапкершілік — берілген тапсырманы уақытында әрі сапалы орындау, өз әрекетінің салдарын түсіну. Жауапты адам уәдесінде тұрады және қиындық туғанда шешім іздейді.",example:"Мысал: жұмысты белгіленген мерзімде аяқтау және нәтижесін тексеру.",importance:"Жауапкершілік жұмыс сапасы мен қауіпсіздігін қамтамасыз етеді."},
+respect:{title:"Сыйластық",sub:"Өзгенің құқығын, пікірін және қадір-қасиетін құрметтеу.",body:"Сыйластық — адамдармен әдепті сөйлесу, пікір айырмашылығын сабырмен қабылдау және ешкімді кемсітпеу. Ол ұжымда жағымды қарым-қатынас қалыптастырады.",example:"Мысал: әріптестің пікірін бөлмей тыңдау және сыпайы жауап беру.",importance:"Сыйластық бірлескен жұмысты жеңілдетіп, сенімді орта қалыптастырады."},
+justice:{title:"Әділдік",sub:"Барлығына тең қарап, шындыққа сүйеніп шешім қабылдау.",body:"Әділдік — жеке таныстыққа немесе пайдаға емес, нақты дерек пен ортақ ережеге сүйену. Әділ маман адамдарға бірдей талап қояды.",example:"Мысал: топтық жұмыста әр адамның үлесін әділ бағалау.",importance:"Әділдік ұжымдағы сенім мен тең мүмкіндікті нығайтады."},
+diligence:{title:"Еңбекқорлық",sub:"Мақсатқа табандылықпен және тұрақты еңбектену арқылы жету.",body:"Еңбекқорлық — жалқаулыққа салынбай, бастаған істі аяқтау, іздену және қиындыққа мойымау. Ол тәжірибе мен шеберлікті дамытады.",example:"Мысал: жаңа кәсіби дағдыны күн сайын жаттығып үйрену.",importance:"Еңбекқорлық кәсіби өсуге және сапалы нәтижеге жеткізеді."},
+empathy:{title:"Жанашырлық",sub:"Өзгенің жағдайын түсініп, қолдау көрсете білу.",body:"Жанашырлық — адамның сезімі мен қажеттілігін түсінуге тырысу, көмек қажет кезде қол ұшын беру. Бұл әсіресе адамдармен тікелей жұмыс істейтін мамандар үшін маңызды.",example:"Мысал: қиналып тұрған адамды мұқият тыңдап, қолдау көрсету.",importance:"Жанашырлық адамға бағытталған, ізгілікті кәсіби қарым-қатынас қалыптастырады."},
+patriotism:{title:"Отансүйгіштік",sub:"Елін құрметтеу және қоғам игілігіне үлес қосу.",body:"Отансүйгіштік — туған жерді, ел тарихы мен мәдениетін құрметтеу, заңды сақтау және қоғамға пайдалы іс атқару.",example:"Мысал: өз мамандығыңды адал атқарып, елдің дамуына үлес қосу.",importance:"Отансүйгіштік азаматтық жауапкершілік пен ортақ мақсатты күшейтеді."},
+ethics:{title:"Кәсіби этика",sub:"Мамандыққа тән әдеп пен мінез-құлық қағидаларын сақтау.",body:"Кәсіби этика — жұмыс барысында адалдықты, құпиялылықты, сыйластықты, жауапкершілікті және кәсіби шекараны сақтау ережелері. Әр маман өз саласының талаптарын білуі керек.",example:"Мысал: қызмет алушының жеке мәліметін рұқсатсыз таратпау.",importance:"Кәсіби этика маманның беделін қорғайды және қоғам сенімін арттырады."}
+};
+function showArticle(key){const a=articles[key];document.getElementById('article').innerHTML=`<h2>${a.title}</h2><p><b>${a.sub}</b></p><p>${a.body}</p><h3>Өмірден мысал</h3><p>${a.example}</p><h3>Кәсіби өмірдегі маңызы</h3><p>${a.importance}</p>`;document.getElementById('article').scrollIntoView({behavior:'smooth',block:'nearest'})}
+function filterValues(){let v=document.getElementById('search').value.toLowerCase();document.querySelectorAll('#sideLinks a').forEach(a=>a.style.display=a.textContent.toLowerCase().includes(v)?'block':'none')}
+function showAccount(){document.getElementById('account').scrollIntoView({behavior:'smooth'})}
+function switchForm(which){document.getElementById('registerForm').classList.toggle('hidden',which!=='register');document.getElementById('loginForm').classList.toggle('hidden',which!=='login');document.getElementById('authMessage').textContent=''}
+function setMessage(t){document.getElementById('authMessage').textContent=t}
+
+
+const qs=[
+{q:"1. Адалдық дегеніміз не?",a:["Шындықты айту және сенімді сақтау","Өзгені алдау","Қателікті жасыру"],c:0},
+{q:"2. Жауапкершілік нені білдіреді?",a:["Міндеттен қашу","Өз ісі мен шешіміне жауап беру","Уәдені орындамау"],c:1},
+{q:"3. Кәсіби этикаға қай әрекет жатады?",a:["Құпия мәліметті тарату","Әріптесті кемсіту","Адамның жеке мәліметін қорғау"],c:2},
+{q:"4. Сыйластық қалай көрінеді?",a:["Өзгенің пікірін тыңдау","Басқаны бөлу","Кемсіту"],c:0}
+];let qi=0,points=0,answered=false;
+function drawQ(){let q=qs[qi];document.getElementById('qText').textContent=q.q;document.getElementById('qAnswers').innerHTML=q.a.map((x,i)=>`<button class="quiz-option" onclick="chooseQ(${i})">${x}</button>`).join('');document.getElementById('qResult').textContent='';document.getElementById('qNext').classList.add('hidden');answered=false}
+function chooseQ(i){if(answered)return;answered=true;let ok=i===qs[qi].c;if(ok)points++;document.querySelectorAll('.quiz-option').forEach(b=>b.disabled=true);document.getElementById('qResult').textContent=ok?'Дұрыс жауап! Жарайсың!':'Бұл жолы дұрыс емес. Дұрыс жауап: '+qs[qi].a[qs[qi].c];document.getElementById('qNext').textContent=qi===qs.length-1?'Нәтижені көру':'Келесі сұрақ →';document.getElementById('qNext').classList.remove('hidden')}
+function nextQ(){if(qi<qs.length-1){qi++;drawQ()}else{document.getElementById('qText').textContent='Тест аяқталды';document.getElementById('qAnswers').innerHTML='';document.getElementById('qResult').textContent='Сіздің нәтижеңіз: '+points+'/'+qs.length;saveQuizResult(points,qs.length);document.getElementById('qNext').textContent='Қайта бастау';document.getElementById('qNext').onclick=()=>{qi=0;points=0;document.getElementById('qNext').onclick=nextQ;drawQ()}}}
+drawQ();
+</script>
+
+
+
+
+<script>
+async function api(path, data){
+  const response=await fetch(path,{method:data?'POST':'GET',headers:data?{'Content-Type':'application/json'}:{},body:data?JSON.stringify(data):undefined,credentials:'same-origin'});
+  const result=await response.json().catch(()=>({message:'Серверден жауап алу мүмкін болмады.'}));
+  if(!response.ok) throw new Error(result.message||'Қате орын алды.');
+  return result;
+}
+function renderUser(user){
+  const logged=!!user;
+  document.getElementById('userLabel').textContent=logged?(user.name||user.email):'Қонақ';
+  document.getElementById('headerAuth').textContent=logged?'Жеке кабинет':'Кіру / Тіркелу';
+  document.getElementById('authForms').classList.toggle('hidden',logged);
+  document.getElementById('profile').classList.toggle('hidden',!logged);
+  if(logged){
+    document.getElementById('profileText').textContent=(user.name||'Қолданушы')+' — '+user.email;
+    document.getElementById('profileResult').textContent=user.lastResult?`Соңғы тест нәтижесі: ${user.lastResult.score}/${user.lastResult.total}`:'Әзірге сақталған тест нәтижесі жоқ.';
+  }
+}
+document.getElementById('registerForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  try{const user=await api('/api/register',{name:document.getElementById('regName').value.trim(),email:document.getElementById('regEmail').value.trim(),password:document.getElementById('regPass').value});renderUser(user);setMessage('Тіркелу сәтті аяқталды!');e.target.reset();}
+  catch(err){setMessage(err.message)}
+});
+document.getElementById('loginForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  try{const user=await api('/api/login',{email:document.getElementById('loginEmail').value.trim(),password:document.getElementById('loginPass').value});renderUser(user);setMessage('Сәтті кірдіңіз!');e.target.reset();}
+  catch(err){setMessage(err.message)}
+});
+document.getElementById('logoutBtn').addEventListener('click',async()=>{
+  try{await api('/api/logout',{});renderUser(null);switchForm('login');setMessage('Аккаунттан шықтыңыз.');}
+  catch(err){setMessage(err.message)}
+});
+async function saveQuizResult(score,total){
+  try{const result=await api('/api/quiz-result',{score,total});if(result.saved){const me=await api('/api/me');renderUser(me);}}
+  catch(err){if(err.message==='Алдымен аккаунтыңызға кіріңіз.')setMessage('Тест нәтижесін сақтау үшін аккаунтыңызға кіріңіз.');}
+}
+(async()=>{try{renderUser(await api('/api/me'));}catch(_){renderUser(null);}})();
+</script>
+
+</body></html>
